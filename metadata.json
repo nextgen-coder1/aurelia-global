@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Global",
+  "description": "An invitation-only global premium fintech platform featuring luxury airport travel concierge, blockchain cross-border settlement, zero Forex markup, and bespoke lifestyle management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
